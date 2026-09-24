@@ -1,0 +1,13 @@
+torch==2.0.0+cu118
+torch-geometric==2.5.1
+pyg-lib==0.2.0+pt20cu118
+torch-scatter==2.1.1+pt20cu118
+torch-sparse==0.6.18+pt20cu118
+dgl==2.1.0+cu118
+networkx==3.0
+numpy==1.24.2
+scipy==1.10.1
+pandas==2.0.3
+scikit-learn==1.3.2
+tqdm==4.56.0
+matplotlib==3.7.1
